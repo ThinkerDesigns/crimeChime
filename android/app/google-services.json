@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778453871739",
+    "project_id": "crime-chime",
+    "storage_bucket": "crime-chime.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778453871739:android:3a67c1e8d80423bc3406de",
+        "android_client_info": {
+          "package_name": "com.example.crime_chime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPuI82OcCT5JFUCK7aRaqUezHnT70YJH0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
